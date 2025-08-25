@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teena Sherly P - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    /* Navigation Bar */
+    nav {
+      position: fixed;
+      width: 100%;
+      background: #2c3e50;
+      padding: 15px 0;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #00c0ff;
+    }
+
+    /* Header Section */
+    header {
+      text-align: center;
+      padding: 100px 20px 50px;
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: white;
+    }
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-bottom: 15px;
+    }
+    header h1 {
+      font-size: 36px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 16px;
+    }
+    header a {
+      color: #00c0ff;
+      text-decoration: none;
+    }
+
+    /* Section Styling */
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    section {
+      margin-bottom: 50px;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      border-left: 5px solid #2c3e50;
+      padding-left: 10px;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: "✔";
+      color: #2c3e50;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <!-- Replace profile.jpg with your photo -->
+    <img src="profile.jpg" alt="Profile Picture">
+    <h1>TEENA SHERLY P</h1>
+    <p>📞 +91 8438431749 | 📧 <a href="mailto:teenasherly204@gmail.com">teenasherly204@gmail.com</a></p>
+    <p>Motivated CS student eager to start an internship/traineeship. Skilled in programming and computer science fundamentals.</p>
+  </header>
+
+  <div class="container">
+    <!-- About Section -->
+    <section id="about">
+      <h2>👩‍💻 About Me</h2>
+      <p>I am a Computer Science student pursuing B.Tech in Computer Science and Business Systems at 
+         K. Ramakrishnan College of Engineering. I am passionate about learning programming, solving problems, 
+         and applying my skills in real-world projects. I am eager to gain experience through internships and 
+         contribute to innovative solutions.</p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>🎓 Education</h2>
+      <ul>
+        <li><b>B.Tech / Computer Science and Business Systems</b> (yet to complete) - K. Ramakrishnan College of Engineering</li>
+        <li><b>HSC</b> - Fuscos Higher Secondary School, Madurai (82%)</li>
+        <li><b>SSLC</b> - Fuscos Higher Secondary School, Madurai</li>
+      </ul>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>💻 Technical Skills</h2>
+      <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C</li>
+        <li>C++</li>
+      </ul>
+
+      <h2>🤝 Interpersonal Skills</h2>
+      <ul>
+        <li>Good communication</li>
+        <li>Self-Management</li>
+        <li>Teamwork</li>
+        <li>Problem-Solving</li>
+        <li>Adaptability</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>📂 Projects</h2>
+      <p>Some of my academic & personal projects include:</p>
+      <ul>
+        <li><b>Student Marks Management System</b> – A Python-based system for storing and calculating student grades.</li>
+        <li><b>Employee Payroll System</b> – Java application to manage employee salary records.</li>
+        <li><b>Smart Beach Cleanup Platform (TideTurn)</b> – IoT-based project idea for cleaner beaches.</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>📬 Contact</h2>
+      <p>If you would like to collaborate, hire me, or know more about my work, feel free to contact me:</p>
+      <ul>
+        <li>📞 Phone: +91 8438431749</li>
+        <li>📧 Email: <a href="mailto:teenasherly204@gmail.com">teenasherly204@gmail.com</a></li>
+        <li>🌍 Location: Madurai, Tamil Nadu, India</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Teena Sherly P | Portfolio</p>
+  </footer>
+
+</body>
+</html>
